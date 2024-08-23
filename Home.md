@@ -1,1 +1,1 @@
-Welcome to the *cloud_mgm_doc* wiki! This repository was created to help the administration of an OpenNebula cloud. This is a private documentation based on best practices for cloud administration. The cloud used for this wiki will be known as SmartApps-CLOUD.
+Welcome to the *cloud_mgm_doc* wiki! This repository was created to help the administration of an OpenNebula cloud. This is a private documentation based on best practices for cloud administration. The cloud used for this wiki will be known as **SmartApps-CLOUD**.
