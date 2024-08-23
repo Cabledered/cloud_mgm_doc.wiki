@@ -30,7 +30,7 @@ SmartApps-CLOUD is an OpenNebula Multi-Node public and private cloud owned by Sm
   - SmartApps-CLOUD-node5-kvm: `4` (with faster CPU)
   - SmartApps-CLOUD-node6-kvm: `5` (with faster CPU)
 - VNets:
-  - Client Network: `0`
+  - Client Network: `0` (default VNet with access to internet)
   - IPMI_NET: `2`
   - SmartApps_MGM_NET: `3`
   - MGM_NET: `4`
@@ -46,8 +46,8 @@ SmartApps-CLOUD is an OpenNebula Multi-Node public and private cloud owned by Sm
 
 - Performance tiers:
   - All cloud resources available: VDC `default`.
-  - Normal CPUs and HDD storage backend: VDC `public`.
   - Faster CPUs and SSD storage backend: VDC `<customer_name1>`
   - Faster CPUs and HDD storage backend: VDC `<customer_name2>`
   - Faster CPUs and Ceph storage backend: VDC `<customer_name3>`
+  - Normal CPUs and HDD storage backend: VDC `<customer_name4>`.
   - (...) and many more performance tiers could be created based on customers needs.
